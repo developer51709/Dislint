@@ -1,6 +1,7 @@
 # Go
 /disclint
 /disclint.exe
+/dislint
 /dist/
 
 # Bot dependencies (rebuilt by each example's install step)
