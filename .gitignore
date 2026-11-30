@@ -1,0 +1,14 @@
+# Go
+/dislint
+/dist/
+
+# Bot dependencies (rebuilt by each example's install step)
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Local artefacts
+*.log
+trace.json
+.disli
