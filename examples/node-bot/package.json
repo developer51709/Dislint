@@ -1,0 +1,13 @@
+{
+  "name": "dislint-example-node-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dislint M0 demo: a real discord.js bot under the emulator",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1"
+  }
+}

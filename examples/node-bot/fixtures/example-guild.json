@@ -1,0 +1,43 @@
+{
+  "bot": {
+    "id": "100000000000000001",
+    "username": "DislintBot",
+    "permissions": ["VIEW_CHANNEL", "SEND_MESSAGES", "READ_MESSAGE_HISTORY", "EMBED_LINKS", "ATTACH_FILES"]
+  },
+  "guilds": [
+    {
+      "id": "900000000000000001",
+      "name": "Dislint Test Guild",
+      "owner_id": "300000000000000001",
+      "roles": [
+        {
+          "id": "900000000000000010",
+          "name": "Moderator",
+          "color": 3447003,
+          "hoist": true,
+          "position": 5,
+          "permissions": "1099511627776",
+          "mentionable": true
+        }
+      ],
+      "channels": [
+        { "id": "200000000000000001", "type": 0, "name": "general", "topic": "general chat" },
+        { "id": "200000000000000002", "type": 0, "name": "mod-log", "topic": "moderation log" }
+      ],
+      "members": [
+        {
+          "user": { "id": "300000000000000001", "username": "owner", "discriminator": "0" },
+          "nick": null,
+          "roles": ["900000000000000010"],
+          "joined_at": "2026-01-01T00:00:00.000000+00:00"
+        },
+        {
+          "user": { "id": "300000000000000002", "username": "user", "discriminator": "0" },
+          "nick": null,
+          "roles": [],
+          "joined_at": "2026-01-01T00:00:00.000000+00:00"
+        }
+      ]
+    }
+  ]
+}

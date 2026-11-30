@@ -1,0 +1,26 @@
+[project]
+name    = "py-bot"
+adapter = "python"
+# On Windows this is ".venv/Scripts/python.exe"; run `dislint doctor` to check.
+entry   = [".venv/bin/python", "bot.py"]
+startup_timeout_ms = 20000
+
+[discord]
+api_version = 10
+intents     = ["GUILDS", "GUILD_MESSAGES", "MESSAGE_CONTENT"]
+shards      = 1
+
+[emulator]
+port        = 0
+compression = "none"
+clock       = "virtual"
+strict_spec = false
+
+[world]
+fixture = "fixtures/example-guild.json"
+
+[tests]
+paths = ["tests/*.suite.toml"]
+
+[report]
+format = ["pretty"]

@@ -1,0 +1,25 @@
+[project]
+name    = "node-bot"
+adapter = "node"
+entry   = ["node", "index.js"]
+startup_timeout_ms = 20000
+
+[discord]
+api_version = 10
+intents     = ["GUILDS", "GUILD_MESSAGES", "MESSAGE_CONTENT"]
+shards      = 1
+
+[emulator]
+port        = 0
+compression = "none"
+clock       = "virtual"
+strict_spec = false
+
+[world]
+fixture = "fixtures/example-guild.json"
+
+[tests]
+paths = ["tests/*.suite.toml"]
+
+[report]
+format = ["pretty"]

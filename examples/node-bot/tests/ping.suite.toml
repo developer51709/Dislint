@@ -1,0 +1,23 @@
+suite = "ping"
+kind  = "gateway"
+
+[[test]]
+name = "replies pong to !ping in #general"
+
+[[test.step]]
+dispatch = { event = "MESSAGE_CREATE", channel = "#general", author = "@user", content = "!ping" }
+
+[[test.step]]
+expect = { rest_calls = [{ method = "POST", path = "/channels/{channel}/messages", content_matches = "pong" }], within_ms = 8000 }
+
+[[test]]
+name = "answers each !ping exactly once"
+
+[[test.step]]
+dispatch = { event = "MESSAGE_CREATE", channel = "#general", author = "@user", content = "!ping" }
+
+[[test.step]]
+dispatch = { event = "MESSAGE_CREATE", channel = "#general", author = "@user", content = "!ping" }
+
+[[test.step]]
+expect = { rest_calls = [{ method = "POST", path = "/channels/{channel}/messages", content_matches = "pong", count = 2 }], within_ms = 8000 }
