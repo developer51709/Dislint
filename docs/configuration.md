@@ -22,7 +22,8 @@ decides which are loaded.
 `entry` is required; a config without it is rejected:
 
 ```
-dislint.toml: [project].entry is required, e.g. entry = [".venv/bin/python", "bot.py"]
+$ disclint doctor
+  [FAIL] config     /path/to/disclint.toml: [project].entry is required, e.g. entry = [".venv/bin/python", "bot.py"]
 ```
 
 Paths in `entry` are resolved against `workdir`, so `[".venv/bin/python", "bot.py"]` works whether
